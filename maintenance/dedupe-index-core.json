@@ -740,6 +740,318 @@
           "url": "https://aclanthology.org/2026.acl-long.1890/"
         }
       ]
+    },
+    "data/expanded_2026_08_27.json": {
+      "sha": "c6a1c9f9257266dfc7ab1073cf9d8d1ca5b3119f",
+      "records": [
+        {
+          "title": "LAFaCT: Attribution-based Localization and Focused Sequential Analysis of Fact-Critical Tokens for Hallucination Detection",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.acl-long.312/",
+          "doi": "10.18653/v1/2026.acl-long.312"
+        },
+        {
+          "title": "MARCH: Multi-Agent Reinforced Check for Hallucination",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.acl-long.1828/",
+          "doi": "10.18653/v1/2026.acl-long.1828"
+        },
+        {
+          "title": "HALP: Detecting Hallucinations in Vision-Language Models without Generating a Single Token",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.eacl-long.287/",
+          "doi": "10.18653/v1/2026.eacl-long.287"
+        },
+        {
+          "title": "CAR-bench: Evaluating the Consistency and Limit-Awareness of LLM Agents under Real-World Uncertainty",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.acl-long.1886/",
+          "doi": "10.18653/v1/2026.acl-long.1886"
+        },
+        {
+          "title": "Logic Matters in Lightweight Hallucination Classification for RAG System",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.acl-long.73/",
+          "doi": "10.18653/v1/2026.acl-long.73"
+        },
+        {
+          "title": "RLSeek: Evidence-Grounded Reasoning for RAG Hallucination Detection",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.acl-long.1492/",
+          "doi": "10.18653/v1/2026.acl-long.1492"
+        },
+        {
+          "title": "Vision-Language Introspection: Mitigating Overconfident Hallucinations in MLLMs via Interpretable Bi-Causal Steering",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.acl-long.1784/",
+          "doi": "10.18653/v1/2026.acl-long.1784"
+        },
+        {
+          "title": "VIB-Probe: Detecting and Mitigating Hallucinations in Vision-Language Models via Variational Information Bottleneck",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.acl-long.1078/",
+          "doi": "10.18653/v1/2026.acl-long.1078"
+        },
+        {
+          "title": "QuCo-RAG: Quantifying Uncertainty from the Pre-training Corpus for Dynamic Retrieval-Augmented Generation",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.812/",
+          "doi": "10.18653/v1/2026.findings-acl.812"
+        },
+        {
+          "title": "Structured Uncertainty guided Clarification for LLM Agents",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.2028/",
+          "doi": "10.18653/v1/2026.findings-acl.2028"
+        },
+        {
+          "title": "Evidential Semantic Entropy for LLM Uncertainty Quantification",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.eacl-long.334/",
+          "doi": "10.18653/v1/2026.eacl-long.334"
+        },
+        {
+          "title": "Re3: Relevance & Recency Retrieval for Mitigating Temporal Hallucination",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.acl-long.1180/",
+          "doi": "10.18653/v1/2026.acl-long.1180"
+        },
+        {
+          "title": "Stable-RAG: Mitigating Retrieval-Permutation-Induced Hallucinations in Retrieval-Augmented Generation",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.acl-long.1188/",
+          "doi": "10.18653/v1/2026.acl-long.1188"
+        },
+        {
+          "title": "Do LLM hallucination detectors suffer from low-resource effect?",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.eacl-long.136/",
+          "doi": "10.18653/v1/2026.eacl-long.136"
+        },
+        {
+          "title": "Evaluating large language models for accuracy incentivizes hallucinations",
+          "presentation": "N/A",
+          "url": "https://www.nature.com/articles/s41586-026-10549-w",
+          "doi": "10.1038/s41586-026-10549-w"
+        },
+        {
+          "title": "Rethinking Hallucinations: Correctness, Consistency, and Prompt Multiplicity",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.eacl-long.327/",
+          "doi": "10.18653/v1/2026.eacl-long.327"
+        },
+        {
+          "title": "HalluZig: Hallucination Detection using Zigzag Persistence",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.eacl-long.159/",
+          "doi": "10.18653/v1/2026.eacl-long.159"
+        },
+        {
+          "title": "Do LLMs Really Know What They Don’t Know? Internal States Mainly Reflect Knowledge Recall Rather Than Truthfulness",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.34/",
+          "doi": "10.18653/v1/2026.findings-acl.34"
+        },
+        {
+          "title": "MeasHalu: Mitigation of Scientific Measurement Hallucinations for Large Language Models with Enhanced Reasoning",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.1386/",
+          "doi": "10.18653/v1/2026.findings-acl.1386"
+        },
+        {
+          "title": "An evaluation of estimative uncertainty in large language models",
+          "presentation": "N/A",
+          "url": "https://www.nature.com/articles/s44260-026-00070-6",
+          "doi": "10.1038/s44260-026-00070-6"
+        }
+      ]
+    },
+    "data/expanded_2026_08_29.json": {
+      "sha": "b8c204d4d1f72e48be1b5dc5f07ffc09765196d2",
+      "records": [
+        {
+          "title": "Calibration-Aware Policy Optimization for Reasoning LLMs",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.acl-long.836/",
+          "doi": "10.18653/v1/2026.acl-long.836"
+        },
+        {
+          "title": "Every Response Counts: Quantifying Uncertainty of LLM-based Multi-Agent Systems through Tensor Decomposition",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.acl-long.737/",
+          "doi": "10.18653/v1/2026.acl-long.737"
+        },
+        {
+          "title": "NeuroSym-Cal: Bridging the Reasoning-Execution Gap in Code Generation via Hierarchical Calibration",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.305/",
+          "doi": "10.18653/v1/2026.findings-acl.305"
+        },
+        {
+          "title": "LatentRefusal: Latent-Signal Refusal for Unanswerable Text-to-SQL Queries",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.1007/",
+          "doi": "10.18653/v1/2026.findings-acl.1007"
+        }
+      ]
+    },
+    "data/expanded_2026_08_30.json": {
+      "sha": "f7f63b269e2d512f1761d07ec3e7548ec85f486a",
+      "records": [
+        {
+          "title": "Towards Mitigating Hallucinations in Large Vision-Language Models by Refining Textual Embeddings",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.2086/",
+          "doi": "10.18653/v1/2026.findings-acl.2086"
+        },
+        {
+          "title": "AHEAD: Attention Head Energy-Aware Dynamics for Hallucination Mitigation in MLLMs",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.425/",
+          "doi": "10.18653/v1/2026.findings-acl.425"
+        },
+        {
+          "title": "Aligning with Your Own Voice: Self-Corrected Preference Learning for Hallucination Mitigation in LVLMs",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.1784/",
+          "doi": "10.18653/v1/2026.findings-acl.1784"
+        },
+        {
+          "title": "LLMs (Almost) Never Abstain Under Medical Uncertainty",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.acl-long.1365/",
+          "doi": "10.18653/v1/2026.acl-long.1365"
+        },
+        {
+          "title": "From RAG to Agentic RAG for Faithful Islamic Question Answering",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.1317/",
+          "doi": "10.18653/v1/2026.findings-acl.1317"
+        }
+      ]
+    },
+    "data/expanded_2026_08_31.json": {
+      "sha": "e2cb39b98d3ea01f023ef0e2ea5bbd9f7b3d806d",
+      "records": [
+        {
+          "title": "Reducing Hallucinations in LLMs via Factuality-Aware Preference Learning",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.1968/",
+          "doi": "10.18653/v1/2026.findings-acl.1968"
+        },
+        {
+          "title": "Answering the Wrong Question: Reasoning Trace Inversion for Abstention in LLMs",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.acl-long.608/",
+          "doi": "10.18653/v1/2026.acl-long.608"
+        },
+        {
+          "title": "Knowing When to Abstain: Medical LLMs Under Clinical Uncertainty",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.eacl-long.291/",
+          "doi": "10.18653/v1/2026.eacl-long.291"
+        },
+        {
+          "title": "Harmful Factuality: LLMs Correcting What They Shouldn’t",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-eacl.46/",
+          "doi": "10.18653/v1/2026.findings-eacl.46"
+        },
+        {
+          "title": "The Unintended Trade-off of AI Alignment: Balancing Hallucination Mitigation and Safety in LLMs",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-eacl.53/",
+          "doi": "10.18653/v1/2026.findings-eacl.53"
+        },
+        {
+          "title": "Decomposed Prompting Does Not Fix Knowledge Gaps, But Helps Models Say “I Don’t Know”",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.1829/",
+          "doi": "10.18653/v1/2026.findings-acl.1829"
+        }
+      ]
+    },
+    "data/expanded_2026_09_01.json": {
+      "sha": "4c48e306a185f5dccab9b799c04ca2e0b1eb908b",
+      "records": [
+        {
+          "title": "Knowing When to Quit: Diagnosing and Training LLMs to Abort Futile Reasoning",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.830/",
+          "doi": "10.18653/v1/2026.findings-acl.830"
+        },
+        {
+          "title": "ART: Attention Replacement Technique to Improve Factuality in LLMs",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.acl-long.1571/",
+          "doi": "10.18653/v1/2026.acl-long.1571"
+        },
+        {
+          "title": "Hallucination in Time-series Large Language Models: An empirical lnvestigation and analysis of mitigation strategies",
+          "presentation": "N/A",
+          "url": "https://www.nature.com/articles/s41598-026-62952-y",
+          "doi": "10.1038/s41598-026-62952-y"
+        },
+        {
+          "title": "PROBE: PROcess-Based BEnchmark for Hallucination Detection",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.2099/",
+          "doi": "10.18653/v1/2026.findings-acl.2099"
+        },
+        {
+          "title": "Purging the Gray Zone: Latent-Geometric Denoising for Precise Knowledge Boundary Awareness",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.122/",
+          "doi": "10.18653/v1/2026.findings-acl.122"
+        },
+        {
+          "title": "Confidence over Time: Confidence Calibration with Temporal Logic for Large Language Model Reasoning",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.484/",
+          "doi": "10.18653/v1/2026.findings-acl.484"
+        },
+        {
+          "title": "FactSelfCheck: Fact-Level Black-Box Hallucination Detection for LLMs",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-eacl.296/",
+          "doi": "10.18653/v1/2026.findings-eacl.296"
+        },
+        {
+          "title": "Streaming Hallucination Detection in Long Chain-of-Thought Reasoning",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.1064/",
+          "doi": "10.18653/v1/2026.findings-acl.1064"
+        }
+      ]
+    },
+    "data/expanded_2026_09_02.json": {
+      "sha": "4cb6ff87cb582f434b033e03c9b29ae0ef230238",
+      "records": [
+        {
+          "title": "PretrainRL: Alleviating Factuality Hallucination of Large Language Models at the Beginning",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.910/",
+          "doi": "10.18653/v1/2026.findings-acl.910"
+        },
+        {
+          "title": "HalluGuard: Evidence-Grounded Small Reasoning Models to Mitigate Hallucinations in Retrieval-Augmented Generation",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.835/",
+          "doi": "10.18653/v1/2026.findings-acl.835"
+        },
+        {
+          "title": "Faithfulness-Aware Uncertainty Quantification for Fact-Checking the Output of Retrieval-Augmented Generation",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.338/",
+          "doi": "10.18653/v1/2026.findings-acl.338"
+        },
+        {
+          "title": "Fallibility, persuadability, and correctability of large language models under sustained conversational misinformation pressure",
+          "presentation": "N/A",
+          "url": "https://www.nature.com/articles/s41598-026-68231-0",
+          "doi": "10.1038/s41598-026-68231-0"
+        }
+      ]
     }
   }
 }
