@@ -1052,6 +1052,345 @@
           "doi": "10.1038/s41598-026-68231-0"
         }
       ]
+    },
+    "data/expanded_2026_09_03.json": {
+      "sha": "46a41beb7422ce40501c2d747ce47bbd99ec0c12",
+      "records": [
+        {
+          "title": "Accuracy and hallucinations in AI-generated medication dosing calculations: a sequential explanatory mixed-methods evaluation",
+          "presentation": "N/A",
+          "url": "https://www.nature.com/articles/s41598-026-69321-9",
+          "doi": "10.1038/s41598-026-69321-9"
+        }
+      ]
+    },
+    "data/expanded_2026_09_03_pm.json": {
+      "sha": "4867aec9d4da22ac5024e0e1fe93c568f6d4d898",
+      "records": [
+        {
+          "title": "Understanding New-Knowledge-Induced Factual Hallucinations in LLMs: Analysis and Interpretation",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.358/",
+          "doi": "10.18653/v1/2026.findings-acl.358"
+        },
+        {
+          "title": "Dynamic PMI-Guided Contrastive Decoding Reduces Hallucination in Large Language Models: A Unified Framework of Fine-Grained Input Transformations",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.1212/",
+          "doi": "10.18653/v1/2026.findings-acl.1212"
+        }
+      ]
+    },
+    "data/expanded_2026_09_04.json": {
+      "sha": "93de291b4037302481322e34a681a0059c9406b2",
+      "records": [
+        {
+          "title": "Confidence Estimation for LLMs in Multi-turn Interactions",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.1280/",
+          "doi": "10.18653/v1/2026.findings-acl.1280"
+        },
+        {
+          "title": "Reasoning about Uncertainty: Do Reasoning Models Know When They Don’t Know?",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-eacl.178/",
+          "doi": "10.18653/v1/2026.findings-eacl.178"
+        },
+        {
+          "title": "Confidence-Calibrated Small-Large Language Model Collaboration for Cost-Efficient Reasoning",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.eacl-long.208/",
+          "doi": "10.18653/v1/2026.eacl-long.208"
+        }
+      ]
+    },
+    "data/expanded_2026_10_28.json": {
+      "sha": "5f05801a52207183254be22982106af80a6a3975",
+      "records": [
+        {
+          "title": "On Epistemic Uncertainty of Visual Tokens for Object Hallucinations in Large Vision-Language Models",
+          "presentation": "Poster",
+          "url": "https://neurips.cc/virtual/2025/poster/116514"
+        },
+        {
+          "title": "Poison as Cure: Visual Noise for Mitigating Object Hallucinations in LVMs",
+          "presentation": "Poster",
+          "url": "https://neurips.cc/virtual/2025/poster/115828"
+        },
+        {
+          "title": "Grounding Language with Vision: A Conditional Mutual Information Calibrated Decoding Strategy for Reducing Hallucinations in LVLMs",
+          "presentation": "Poster",
+          "url": "https://neurips.cc/virtual/2025/poster/117625"
+        },
+        {
+          "title": "The Curse of Multi-Modalities: Evaluating Hallucinations of Large Multimodal Models across Language, Visual, and Audio",
+          "presentation": "Poster",
+          "url": "https://neurips.cc/virtual/2025/poster/121756"
+        },
+        {
+          "title": "GLSim: Detecting Object Hallucinations in LVLMs via Global-Local Similarity",
+          "presentation": "Poster",
+          "url": "https://neurips.cc/virtual/2025/poster/117360"
+        },
+        {
+          "title": "Mitigating Hallucination in VideoLLMs via Temporal-Aware Activation Engineering",
+          "presentation": "Poster",
+          "url": "https://neurips.cc/virtual/2025/poster/119674"
+        },
+        {
+          "title": "ViCrit: A Verifiable Reinforcement Learning Proxy Task for Visual Perception in VLMs",
+          "presentation": "Poster",
+          "url": "https://neurips.cc/virtual/2025/poster/116500"
+        },
+        {
+          "title": "Auditing Meta-Cognitive Hallucinations in Reasoning Large Language Models",
+          "presentation": "Poster",
+          "url": "https://neurips.cc/virtual/2025/poster/115780"
+        },
+        {
+          "title": "FLOW-ABSTAIN: Modeling the Answerable Manifold for Query-Aware Abstention in Large Language Models",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.645/"
+        },
+        {
+          "title": "Towards Reliable Truth-Aligned Uncertainty Estimation in Large Language Models",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1471/"
+        },
+        {
+          "title": "Uncovering the Knowledge Boundaries and Mechanistic \"Knob\" of LLMs",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1262/"
+        },
+        {
+          "title": "Beyond Visual Neglect: Context-Preference Activation Steering for Mitigating MLLM Hallucinations",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1156/"
+        },
+        {
+          "title": "RADAM: A Retrieval-Augmented Detection and Mitigation Framework for Faithfulness Hallucinations",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1573/"
+        },
+        {
+          "title": "Visual Representation Regularization for Multimodal Hallucination Mitigation",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1561/"
+        },
+        {
+          "title": "Detecting Hallucinations for Large Language Model-Based Knowledge Graph Reasoning",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.155/"
+        },
+        {
+          "title": "Harmless Yet Harmful: Neutral Prompting Attacks for Stealthy Hallucination Steering in Agent Skills",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1274/"
+        },
+        {
+          "title": "Guard Models Are Overconfident Where Base Models Are Uncertain",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.2276/"
+        },
+        {
+          "title": "Fortifying Hallucination Detection Under Distribution Shift in Short-Form QA",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.113/"
+        },
+        {
+          "title": "Hallucination as Exploit: Evidence-Carrying Multimodal Agents",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.871/"
+        },
+        {
+          "title": "SAGE: Answer-Conditioned Uncertainty Targets for Verbal Confidence Alignment",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1214/"
+        },
+        {
+          "title": "A Pre-Generation Epistemic Routing Axis in Language Models",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1324/"
+        },
+        {
+          "title": "Sieve and Sage: Efficient Distraction Filtering for Reliable RALM Abstention",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.2356/"
+        },
+        {
+          "title": "Target-Aware Calibration Data Selection for Preserving Uncertainty in Quantized Language Models",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.670/"
+        },
+        {
+          "title": "The Privacy-Hallucination Tradeoff in Differentially Private Language Models",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.2088/"
+        },
+        {
+          "title": "Efficient Hallucination Detection in Automatic Code Generation",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.2143/",
+          "doi": "10.18653/v1/2026.findings-acl.2143"
+        },
+        {
+          "title": "CEBC: Conformal Evidence-Bounded Control for Low-Hallucination Vision–Language Generation",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.acl-long.2142/",
+          "doi": "10.18653/v1/2026.acl-long.2142"
+        },
+        {
+          "title": "Two Pathways to Truthfulness: On the Intrinsic Encoding of LLM Hallucinations",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.acl-long.1173/",
+          "doi": "10.18653/v1/2026.acl-long.1173"
+        },
+        {
+          "title": "Mitigating Hallucinations in Large Vision-Language Models without Performance Degradation",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.acl-long.89/",
+          "doi": "10.18653/v1/2026.acl-long.89"
+        },
+        {
+          "title": "KGHaluBench: A Knowledge Graph-Based Hallucination Benchmark for Evaluating the Breadth and Depth of LLM Knowledge",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-eacl.206/",
+          "doi": "10.18653/v1/2026.findings-eacl.206"
+        },
+        {
+          "title": "ClinDet-Bench: Beyond Abstention, Evaluating Judgment Determinability of LLMs in Clinical Decision-Making",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.acl-industry.47/",
+          "doi": "10.18653/v1/2026.acl-industry.47"
+        },
+        {
+          "title": "Abstain-R1: Calibrated Abstention and Post-Refusal Clarification via Verifiable RL",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-acl.985/",
+          "doi": "10.18653/v1/2026.findings-acl.985"
+        },
+        {
+          "title": "Training language models to be warm can reduce accuracy and increase sycophancy",
+          "presentation": "N/A",
+          "url": "https://www.nature.com/articles/s41586-026-10410-0",
+          "doi": "10.1038/s41586-026-10410-0"
+        },
+        {
+          "title": "A unified multi-domain framework for hallucination detection and reliability evaluation in large language models",
+          "presentation": "N/A",
+          "url": "https://www.nature.com/articles/s41598-026-76014-w",
+          "doi": "10.1038/s41598-026-76014-w"
+        },
+        {
+          "title": "CausalLens: Sensitivity-Guided Multi-Head Causal Intervention for Hallucination Mitigation in Large Vision-Language Models",
+          "presentation": "Not verified",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Ji_CausalLens_Sensitivity-Guided_Multi-Head_Causal_Intervention_for_Hallucination_Mitigation_in_Large_CVPR_2026_paper.html"
+        },
+        {
+          "title": "AXG-Reasoner: Error Detection and Explanation in Long Task Videos with Vision-Language Models",
+          "presentation": "Not verified",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lee_AXG-Reasoner_Error_Detection_and_Explanation_in_Long_Task_Videos_with_CVPR_2026_paper.html"
+        },
+        {
+          "title": "ZINA: Multimodal Fine-grained Hallucination Detection and Editing",
+          "presentation": "Not verified",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wada_ZINA_Multimodal_Fine-grained_Hallucination_Detection_and_Editing_CVPR_2026_paper.html"
+        },
+        {
+          "title": "MoD-DPO: Towards Mitigating Cross-modal Hallucinations in Omni LLMs using Modality Decoupled Preference Optimization",
+          "presentation": "Not verified",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Chaubey_MoD-DPO_Towards_Mitigating_Cross-modal_Hallucinations_in_Omni_LLMs_using_Modality_CVPR_2026_paper.html"
+        },
+        {
+          "title": "Reallocating Attention Across Layers to Reduce Multimodal Hallucination",
+          "presentation": "Not verified",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Lu_Reallocating_Attention_Across_Layers_to_Reduce_Multimodal_Hallucination_CVPR_2026_paper.html"
+        },
+        {
+          "title": "Locate-then-Sparsify: Attribution Guided Sparse Strategy for Visual Hallucination Mitigation",
+          "presentation": "Not verified",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Dang_Locate-then-Sparsify_Attribution_Guided_Sparse_Strategy_for_Visual_Hallucination_Mitigation_CVPR_2026_paper.html"
+        },
+        {
+          "title": "Overthinking Causes Hallucination: Tracing Confounder Propagation in Vision Language Models",
+          "presentation": "Not verified",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Shoby_Overthinking_Causes_Hallucination_Tracing_Confounder_Propagation_in_Vision_Language_Models_CVPRF_2026_paper.html"
+        },
+        {
+          "title": "Attention-Space Contrastive Guidance for Efficient Hallucination Mitigation in LVLMs",
+          "presentation": "Not verified",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Jo_Attention-Space_Contrastive_Guidance_for_Efficient_Hallucination_Mitigation_in_LVLMs_CVPRF_2026_paper.html"
+        },
+        {
+          "title": "Alleviating Hallucinations in Large Vision-Language Models via Decoding-Time Perturbation Adaptation",
+          "presentation": "Not verified",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Bai_Alleviating_Hallucinations_in_Large_Vision-Language_Models_via_Decoding-Time_Perturbation_Adaptation_CVPRF_2026_paper.html"
+        },
+        {
+          "title": "Counterfactual Segmentation Reasoning: Diagnosing and Mitigating Pixel-Grounding Hallucination",
+          "presentation": "Not verified",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Li_Counterfactual_Segmentation_Reasoning_Diagnosing_and_Mitigating_Pixel-Grounding_Hallucination_CVPRF_2026_paper.html"
+        },
+        {
+          "title": "Mitigating Object Hallucinations in LVLMs via Attention Imbalance Rectification",
+          "presentation": "Not verified",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026F/html/Sun_Mitigating_Object_Hallucinations_in_LVLMs_via_Attention_Imbalance_Rectification_CVPRF_2026_paper.html"
+        }
+      ]
+    },
+    "data/expanded_2026_11_18.json": {
+      "sha": "1181ace85ca1511e0f43e00e47543417ef099be3",
+      "records": [
+        {
+          "title": "ToolHACE: A Dataset for Detecting Hallucinations in Tool-Based LLM Responses",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1919/"
+        },
+        {
+          "title": "DynHD: Hallucination Detection for Diffusion Large Language Models via Denoising Dynamics Deviation Learning",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.368/"
+        },
+        {
+          "title": "Dynamic Alignment Compensation for Hallucination Mitigation in Large Vision-Language Models",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.161/",
+          "doi": "10.18653/2026.findings-emnlp.161"
+        }
+      ]
+    },
+    "data/expanded_2026_11_19.json": {
+      "sha": "2876ae9a723598e57974ab89482e4d00cc301db9",
+      "records": [
+        {
+          "title": "Agentic Uncertainty Quantification",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1416/",
+          "doi": "10.18653/2026.findings-emnlp.1416"
+        },
+        {
+          "title": "INTRYGUE: Induction-Aware Entropy Gating for Reliable RAG Uncertainty Estimation",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.emnlp-main.2236/"
+        },
+        {
+          "title": "When Response Variation Does Not Indicate Uncertainty: Hallucination Detection for Multi-Answer Queries",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.emnlp-main.864/"
+        },
+        {
+          "title": "CHARM: Character Hallucination for Multicultural Role Play Benchmark",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.460/",
+          "doi": "10.18653/2026.findings-emnlp.460"
+        },
+        {
+          "title": "K-FinHallu: A Hallucination Detection Benchmark for Multi-Turn RAG in Korean Finance",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.2053/",
+          "doi": "10.18653/2026.findings-emnlp.2053"
+        }
+      ]
     }
   }
 }
