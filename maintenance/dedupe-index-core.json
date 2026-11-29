@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "coverage": "Partial; only listed blob SHAs are covered. Do not infer global uniqueness.",
+  "coverage": "All 30 data files referenced by index.html indexed at listed blob SHAs; revalidate changed blobs before inferring uniqueness.",
   "shards": {
     "data/papers.json": {
       "sha": "90f27bdd4cbf40c6a9e0aafa76d5937390ee743f",
@@ -1389,6 +1389,216 @@
           "presentation": "Not verified",
           "url": "https://aclanthology.org/2026.findings-emnlp.2053/",
           "doi": "10.18653/2026.findings-emnlp.2053"
+        }
+      ]
+    },
+    "data/expanded_2026_11_20.json": {
+      "sha": "73486aee9eabaceb54e30a8c8debcde8a65cfbd5",
+      "records": [
+        {
+          "presentation": "Not verified",
+          "title": "Exploring Agentic Tool-Calling Decisions via Uncertainty-Aligned Reinforcement Learning",
+          "url": "https://aclanthology.org/2026.findings-emnlp.513/",
+          "doi": "10.18653/2026.findings-emnlp.513"
+        },
+        {
+          "presentation": "Not verified",
+          "title": "LLM Abstention Can Be a Prompt Artifact, in Addition to Genuine Uncertainty",
+          "url": "https://aclanthology.org/2026.emnlp-main.549/",
+          "doi": "10.18653/2026.emnlp-main.549"
+        },
+        {
+          "presentation": "Not verified",
+          "title": "Overview of SHROOM-Visions 2026: A Shared Task on Hallucination Detection in Large Vision-Language Models",
+          "url": "https://aclanthology.org/2026.uncertainlp-main.27/",
+          "doi": "10.18653/2026.uncertainlp-main.27"
+        }
+      ]
+    },
+    "data/expanded_2026_11_20_pm.json": {
+      "sha": "ef34694b94f35aad4af40a437ae13a266de4a733",
+      "records": [
+        {
+          "title": "Beyond the Final Layer: Intermediate Representations for Better Multilingual Calibration in Large Language Models",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.emnlp-main.958/"
+        },
+        {
+          "title": "The Mirage of Calibrated Confidence: Trajectory-Independence of Verbalized Confidence in Vision-Language Models",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.emnlp-main.1506/"
+        },
+        {
+          "title": "OmniHalluc-L: Counterfactual Benchmarking and Modality-Perturbation Calibration for Long-Form Omni Hallucination",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.emnlp-main.882/"
+        }
+      ]
+    },
+    "data/expanded_2026_11_21.json": {
+      "sha": "499b5dc11f46335ee930edf9404b1805c98a10de",
+      "records": [
+        {
+          "presentation": "Not verified",
+          "title": "PropUQ-MAS: Propagation-Aware Uncertainty Quantification for LLM Multi-Agent Systems",
+          "url": "https://aclanthology.org/2026.emnlp-main.891/",
+          "doi": "10.18653/2026.emnlp-main.891"
+        },
+        {
+          "presentation": "Not verified",
+          "title": "Last Step Matters: Early Uncertainty Cannot Predict Failure in Long-Horizon Agents",
+          "url": "https://aclanthology.org/2026.emnlp-main.475/",
+          "doi": "10.18653/2026.emnlp-main.475"
+        },
+        {
+          "presentation": "Not verified",
+          "title": "HaluMem: Evaluating Hallucinations in Memory Systems of Agents",
+          "url": "https://aclanthology.org/2026.emnlp-main.220/",
+          "doi": "10.18653/2026.emnlp-main.220"
+        },
+        {
+          "presentation": "Not verified",
+          "title": "Perceive, Localize, Reflect: Evidence-Anchored Multi-Agent Debate for MLLM Hallucination Mitigation",
+          "url": "https://aclanthology.org/2026.emnlp-main.1597/",
+          "doi": "10.18653/2026.emnlp-main.1597"
+        }
+      ]
+    },
+    "data/expanded_2026_11_21_pm.json": {
+      "sha": "b43b5b1b3630265597b3fa4685accb7a54599be0",
+      "records": [
+        {
+          "title": "To Answer or to Abstain: Mitigating Search-Agent Hallucinations via Abstention-Aware Reinforcement Learning",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.emnlp-main.161/",
+          "doi": "10.18653/2026.emnlp-main.161"
+        },
+        {
+          "title": "Ask, Condition or Abstain: Reinforcement Learning for Missing-Premise Reasoning",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.emnlp-main.1440/",
+          "doi": "10.18653/2026.emnlp-main.1440"
+        },
+        {
+          "title": "Are LLM Decisions Faithful to Verbal Confidence?",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.emnlp-main.759/",
+          "doi": "10.18653/2026.emnlp-main.759"
+        },
+        {
+          "title": "What Makes Agent Memory Useful for Reliable Unanswerable Question Handling?",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.emnlp-main.1886/",
+          "doi": "10.18653/2026.emnlp-main.1886"
+        },
+        {
+          "title": "Agent-Trident: A Three-Level Progressive Diagnostic Benchmark for Tool-Use Hallucination in LLM Agents",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1862/",
+          "doi": "10.18653/2026.findings-emnlp.1862"
+        },
+        {
+          "title": "Hallucination-Aware Multi-Agent RAG via Internal Attention Rewards",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.1809/",
+          "doi": "10.18653/2026.findings-emnlp.1809"
+        },
+        {
+          "title": "OmniHallu: Unified Hallucination Detection for Cross-Modal Comprehension and Generation in Multimodal Large Language Models",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.644/",
+          "doi": "10.18653/2026.findings-emnlp.644"
+        },
+        {
+          "title": "Unstitching the Chimera: Frame-Level Risk and Train-Free Mitigation for Video Hallucination",
+          "presentation": "Not verified",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Unstitching_the_Chimera_Frame-Level_Risk_and_Train-Free_Mitigation_for_Video_CVPR_2026_paper.html"
+        },
+        {
+          "title": "Thinking in Uncertainty: Mitigating Hallucinations in MLRMs with Latent Entropy-Aware Decoding",
+          "presentation": "Not verified",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Thinking_in_Uncertainty_Mitigating_Hallucinations_in_MLRMs_with_Latent_Entropy-Aware_CVPR_2026_paper.html"
+        }
+      ]
+    },
+    "data/expanded_2026_11_22.json": {
+      "sha": "0299323e93f8b1c00eb1f1c32aabf793527ab4bf",
+      "records": [
+        {
+          "title": "DualStake: Dual-Path Confidence Calibration in Deep Research Agent",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.emnlp-main.389/",
+          "doi": "10.18653/2026.emnlp-main.389"
+        },
+        {
+          "title": "From Answers to Interpretations: Rethinking Ambiguity-Induced Aleatoric Uncertainty Estimation in LLMs",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.2455/",
+          "doi": "10.18653/2026.findings-emnlp.2455"
+        },
+        {
+          "title": "Tracking Truth Through Layers: Temporal Dynamics of Fact Representations for Hallucination Detection in LLMs",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.297/",
+          "doi": "10.18653/2026.findings-emnlp.297"
+        },
+        {
+          "title": "A Comprehensive Analysis for Visual Object Hallucination in Large Vision-Language Models",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.115/"
+        }
+      ]
+    },
+    "data/expanded_2026_11_23.json": {
+      "sha": "ec8a702ec891a05971cc75899a36e19084a570ba",
+      "records": [
+        {
+          "title": "Ask or Assume? Uncertainty-Aware Clarification-Seeking in Coding Agents",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.15/",
+          "doi": "10.18653/2026.findings-emnlp.15"
+        },
+        {
+          "title": "How to Speculate about Uncertainty in Agentic Coding? A Draft-Model Gate Method",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.emnlp-industry.206/"
+        },
+        {
+          "title": "SVR-MAD: A Bayesian-Inspired Framework for Posterior-Guided Multi-Agent Debate",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.findings-emnlp.483/"
+        }
+      ]
+    },
+    "data/expanded_2026_11_23_pm.json": {
+      "sha": "4c85c74d8cd979f7dd136246b9535412d634888c",
+      "records": [
+        {
+          "title": "AgentHallu: Benchmarking Automated Hallucination Attribution of LLM-based Agents",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.emnlp-main.925/",
+          "doi": "10.18653/2026.emnlp-main.925"
+        },
+        {
+          "title": "LexAgentHallu: A Hierarchical Benchmark for Profiling Hallucinations in Legal Agents",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.emnlp-main.2121/",
+          "doi": "10.18653/2026.emnlp-main.2121"
+        },
+        {
+          "title": "Teaching LLMs to Abstain via Fine-Grained Semantic Confidence Reward",
+          "presentation": "Not verified",
+          "url": "https://aclanthology.org/2026.emnlp-main.243/"
+        }
+      ]
+    },
+    "data/expanded_2026_11_24.json": {
+      "sha": "803fb104ec672163b799ee4dc19382eeee5168fc",
+      "records": [
+        {
+          "title": "Breaking the Illusion: When Positive Meets Negative in Multimodal Decoding",
+          "presentation": "Not verified",
+          "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Breaking_the_Illusion_When_Positive_Meets_Negative_in_Multimodal_Decoding_CVPR_2026_paper.html"
         }
       ]
     }
