@@ -187,3 +187,13 @@ Added three EMNLP 2026 Main Conference papers in `data/expanded_2026_11_23_pm.js
 ## Verified additions — 2026-11-24
 
 Added one CVPR 2026 Main Conference paper, *Breaking the Illusion: When Positive Meets Negative in Multimodal Decoding* (Yubo Jiang et al., pp. 4210–4220), to `data/expanded_2026_11_24.json`. Verified against the [CVF Open Access proceedings](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Breaking_the_Illusion_When_Positive_Meets_Negative_in_Multimodal_Decoding_CVPR_2026_paper.html). No matching title in the 29 pre-existing data JSON files. Presentation remains `Not verified`; no new official presentation labels or metadata corrections. `data/papers.json` remains unchanged.
+
+## Verified additions — 2026-11-30
+
+Five November IJCNLP-AACL 2026 papers (two main-conference long papers and three Findings papers) were added after checking the 30-file historical index. All presentation statuses are `Not verified`.
+
+- [DECK: A Consistency × Confidence Taxonomy of LLM Hallucinations](https://aclanthology.org/2026.findings-aacl.164/) — Findings; hallucination detection, confidence estimation, uncertainty evaluation.
+- [When Do Supervised UQ Ensembles Improve LLM Hallucination Detection? A Robustness Study](https://aclanthology.org/2026.findings-aacl.159/) — Findings; hallucination detection, uncertainty estimation, distribution shift.
+- [Detect Before You Disambiguate: Perturbation-Based Input Ambiguity Detection in LLMs](https://aclanthology.org/2026.aacl-long.256/) — Main Conference; input uncertainty, ambiguity detection.
+- [Quantifying Uncertainty Through Coverage in Latent Semantic Space](https://aclanthology.org/2026.findings-aacl.125/) — Findings; uncertainty estimation, hallucination detection.
+- [The Geometry of Uncertainty in Language Model Representations](https://aclanthology.org/2026.aacl-long.122/) — Main Conference; uncertainty detection, hallucination detection, representation probing.
