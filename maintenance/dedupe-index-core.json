@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "coverage": "All 30 data files referenced by index.html indexed at listed blob SHAs; revalidate changed blobs before inferring uniqueness.",
+  "coverage": "All 31 data files referenced by index.html indexed at listed blob SHAs; revalidate changed blobs before inferring uniqueness.",
   "shards": {
     "data/papers.json": {
       "sha": "90f27bdd4cbf40c6a9e0aafa76d5937390ee743f",
@@ -1599,6 +1599,41 @@
           "title": "Breaking the Illusion: When Positive Meets Negative in Multimodal Decoding",
           "presentation": "Not verified",
           "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Breaking_the_Illusion_When_Positive_Meets_Negative_in_Multimodal_Decoding_CVPR_2026_paper.html"
+        }
+      ]
+    },
+    "data/expanded_2026_11_30.json": {
+      "sha": "5319e96f288445a92d4a07ca0d76367fa58b0c3c",
+      "records": [
+        {
+          "title": "DECK: A Consistency × Confidence Taxonomy of LLM Hallucinations",
+          "url": "https://aclanthology.org/2026.findings-aacl.164/",
+          "doi": "10.18653/2026.findings-aacl.164",
+          "presentation": "Not verified"
+        },
+        {
+          "title": "When Do Supervised UQ Ensembles Improve LLM Hallucination Detection? A Robustness Study",
+          "url": "https://aclanthology.org/2026.findings-aacl.159/",
+          "doi": "10.18653/2026.findings-aacl.159",
+          "presentation": "Not verified"
+        },
+        {
+          "title": "Detect Before You Disambiguate: Perturbation-Based Input Ambiguity Detection in LLMs",
+          "url": "https://aclanthology.org/2026.aacl-long.256/",
+          "doi": "10.18653/2026.aacl-long.256",
+          "presentation": "Not verified"
+        },
+        {
+          "title": "Quantifying Uncertainty Through Coverage in Latent Semantic Space",
+          "url": "https://aclanthology.org/2026.findings-aacl.125/",
+          "doi": "10.18653/2026.findings-aacl.125",
+          "presentation": "Not verified"
+        },
+        {
+          "title": "The Geometry of Uncertainty in Language Model Representations",
+          "url": "https://aclanthology.org/2026.aacl-long.122/",
+          "doi": "10.18653/2026.aacl-long.122",
+          "presentation": "Not verified"
         }
       ]
     }
