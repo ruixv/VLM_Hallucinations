@@ -1,0 +1,29 @@
+{
+  "meta": {
+    "verified_on": "2026-12-01",
+    "note": "Official EMNLP proceedings backlog addition; checked against 31 indexed datasets at unchanged blob SHAs."
+  },
+  "papers": [
+    {
+      "title": "HALT: Hallucination Assessment via Log-probs as Time series",
+      "authors": "Ahmad Shapiro, Karan Taneja, Ashok Goel",
+      "year": 2026,
+      "venue": "EMNLP",
+      "track": "Main Conference",
+      "paper_type": "Conference paper",
+      "presentation": "Not verified",
+      "system_type": [
+        "LLM"
+      ],
+      "research_tasks": [
+        "hallucination detection",
+        "confidence estimation"
+      ],
+      "url": "https://aclanthology.org/2026.emnlp-main.399/",
+      "doi": "10.18653/2026.emnlp-main.399",
+      "pages": "9174–9190",
+      "source_type": "ACL Anthology official proceedings",
+      "verified_on": "2026-12-01"
+    }
+  ]
+}

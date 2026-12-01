@@ -120,3 +120,8 @@ Five November IJCNLP-AACL 2026 papers (two main-conference long papers and three
 - [Detect Before You Disambiguate: Perturbation-Based Input Ambiguity Detection in LLMs](https://aclanthology.org/2026.aacl-long.256/) — Main Conference; input uncertainty, ambiguity detection.
 - [Quantifying Uncertainty Through Coverage in Latent Semantic Space](https://aclanthology.org/2026.findings-aacl.125/) — Findings; uncertainty estimation, hallucination detection.
 - [The Geometry of Uncertainty in Language Model Representations](https://aclanthology.org/2026.aacl-long.122/) — Main Conference; uncertainty detection, hallucination detection, representation probing.
+
+## Verified additions — 2026-12-01
+
+- Added [HALT: Hallucination Assessment via Log-probs as Time series](https://aclanthology.org/2026.emnlp-main.399/) (EMNLP 2026 Main Conference; LLM hallucination detection and confidence estimation) in `data/expanded_2026_12_01.json`. Official ACL Anthology title, authors, DOI and pages verified; presentation remains `Not verified`.
+- Compared all 31 previous data blob SHAs against the persistent index in a single recursive tree read; no changed shards or matching title/identifier. Seed unchanged.

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "coverage": "All 31 data files referenced by index.html indexed at listed blob SHAs; revalidate changed blobs before inferring uniqueness.",
+  "coverage": "All 32 data files referenced by index.html indexed at listed blob SHAs; revalidate changed blobs before inferring uniqueness.",
   "shards": {
     "data/papers.json": {
       "sha": "90f27bdd4cbf40c6a9e0aafa76d5937390ee743f",
@@ -1633,6 +1633,17 @@
           "title": "The Geometry of Uncertainty in Language Model Representations",
           "url": "https://aclanthology.org/2026.aacl-long.122/",
           "doi": "10.18653/2026.aacl-long.122",
+          "presentation": "Not verified"
+        }
+      ]
+    },
+    "data/expanded_2026_12_01.json": {
+      "sha": "b3565ed68f518912b1399837c48d58ac48f73a3d",
+      "records": [
+        {
+          "title": "HALT: Hallucination Assessment via Log-probs as Time series",
+          "url": "https://aclanthology.org/2026.emnlp-main.399/",
+          "doi": "10.18653/2026.emnlp-main.399",
           "presentation": "Not verified"
         }
       ]
